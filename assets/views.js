@@ -6,6 +6,11 @@ function readingAt(s){
  const t=String(resume[s.id]||0),g=t.startsWith('g')&&s.frames.length
  return g?'g'+clamp(t.slice(1),s.frames.length):String(clamp(t,s.pages.length))
 }
+function cameraLink(s,end=false){
+ if(!s.interaction)return ''
+ const camera='<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3.5 7h3.8l1.6-2.4h6.2L16.7 7h3.8a1.5 1.5 0 0 1 1.5 1.5v10a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 18.5v-10A1.5 1.5 0 0 1 3.5 7Z"/><circle cx="12" cy="13.1" r="4.2"/><path d="M18.5 10h.4"/></svg>'
+ return `<a class="camera-story${end?' camera-end':''}" href="${esc(s.interaction)}">${camera}${end?'我也来拍一张':'拍跨年全景'}${icon('arrow')}</a>`
+}
 function storyShelf(rows,full=false){
  const alone=rows.length===1
  return `<div class="books ${full?'full':''} ${alone?'solo':''}">${rows.map(s=>{
@@ -17,6 +22,7 @@ function storyShelf(rows,full=false){
     <h3><a data-story="${s.id}" href="${go}">${esc(s.title)}</a></h3>
     <div class="long-note">${s.sub?`<strong>${esc(s.sub)}</strong>`:''}<p>${esc(s.blurb)}</p></div>
     <div class="book-actions"><a class="btn compact coral" data-story="${s.id}" href="${go}">${icon('book')}${call}</a>${heart('story/'+s.id)}</div>
+    ${cameraLink(s)}
     ${start!=='0'?`<a class="restart" href="#/read/${s.id}/0" data-story="${s.id}">从封面重读</a>`:''}
    </div></article>`
  }).join('')}</div>`
@@ -85,7 +91,7 @@ function packBlock(pack){
 }
 function stickerPage(id){
  const packs=DB.packs.some(p=>p.id===id)?DB.packs.filter(p=>p.id===id):DB.packs
- return `<div class="container inner">${toolbar('表情包','点一下就能看大图，下载透明 PNG 送给聊天框里的朋友。','patch',`<button class="btn ivory compact" data-shuffle>${icon('sparkle')}随机挑一张</button>`)}
+ return `<div class="container inner">${toolbar('表情包','点一下就能看大图，挑张表情送给聊天框里的朋友。','patch',`<button class="btn ivory compact" data-shuffle>${icon('sparkle')}随机挑一张</button>`)}
  <div class="filter-bar">${collectionButtons()}<label class="filter">${icon('search')}<input type="search" id="filter" autocomplete="off" placeholder="搜表情，比如开心、谢谢" aria-label="搜索表情或心情"><span id="found" role="status"></span></label></div>
  ${packs.map(packBlock).join('')}
  <div class="no-result" hidden><img src="assets/bunny.svg" alt=""><p>没翻到这个表情，换个词试试？</p><button data-clear class="more">看全部表情 ${icon('arrow')}</button></div></div>`
@@ -116,7 +122,7 @@ function openSticker(key,pool,sample=false){
  const exchange=`<div class="example"><div class="question">${esc(s.chat)}</div>${art}</div>`
  showPopup(`<div class="try-sticker">${s.chat?`<button class="more" data-sample aria-pressed="${sample}">${icon(sample?'zoom':'smile')}${sample?'看大图':'放进聊天框试试'}</button>`:''}${linkButton('#/stickers/'+s.pack.id+'/'+s.id)}</div>
   <div class="pop-art">${sample?exchange:art}${arrows(pool)}</div>
-  <div class="pop-caption"><div><h2 id="pop-title">${esc(s.text)}</h2><p>${esc(s.pack.title)} · 透明 PNG</p></div>
+  <div class="pop-caption"><div><h2 id="pop-title">${esc(s.text)}</h2><p>${s.pack.transparent?esc(s.pack.title)+` · 透明 PNG`:`跨年特别篇 · PNG`}</p></div>
   ${heart('emoji/'+s.key,true)}</div>
   <div class="pop-end"><a data-png="${s.key}" download="如衣_${esc(s.text)}.png" class="btn coral" href="${esc(s.src)}">${icon('save')}保存这张</a>${packAction(s.pack)}</div>`,'sticker-pop',{kind:'emoji',id:key,pool,sample})
 }
@@ -180,7 +186,7 @@ function creditsPage(){
  return `<article class="container inner credits">${toolbar('创作与署名','这里记着画本里每一位朋友的来处。','book')}
  <h2>如衣与纽扣兔</h2><p>画本策划、故事编排与二创署名为如衣。首页的画师是虚构形象。站点插画使用 AI 生成，纽扣兔的聊天表情用矢量线条绘制。可以把透明表情保存下来，送进日常聊天。</p>
  <h2>${esc(DB.collections.chat?.name||'AI 娘的故事')}</h2>
- <p>《圣诞老人请坐第一排》和《今天也在摸鱼》是两个可以单独阅读的故事。《第一场雪》记录拆开圣诞礼物的那一刻，《今天也在摸鱼》的同名壁纸留住了那只小黄鸭。</p>
+ <p>《这张照片拍了两年》里的两张合影做成了壁纸，加演里的「收到。」也能带进聊天框。《第一场雪》留住了圣诞夜拆礼物的那一刻，《今天也在摸鱼》的同名壁纸里还藏着一只小黄鸭。</p>
  <p>本系列为非官方、非商业的虚构同人作品，画面使用 AI 生成。漫画和壁纸经过重新构图、表情与服饰调整，漫画另行编写分镜、对白并排制字标。高清壁纸经过超分辨率放大。原角色、产品名和品牌标识的权利归相应权利人。</p>
  <ul><li>AI 娘造型参考 ZipZipPipe ${a('https://www.pixiv.net/artworks/148186519','《AI娘化》')}，保留署名，仅作非商业使用。</li>
  <li>鲸鱼娘「溟月」原设为上善无形，见${a('https://www.bilibili.com/opus/1231977657712771073','原始声明')}及${a('https://www.bilibili.com/opus/1253873972180680713','非商业二创说明')}。DeepSeek 女仆造型由 ZipZipPipe 改编，见${a('https://www.bilibili.com/video/BV1tE9XBbErS/','《大AI和小AI们》')}。</li>
@@ -188,5 +194,6 @@ function creditsPage(){
  <li>称呼与性格参考 Mr. Denial（否定先生）编写的${a('https://github.com/Tiramisu-neko/ai-character-cards-and-lore/tree/8966f9ac485588ae298fb541c75c992d2f47b7e4','《角色设定与创作手册》及角色卡')}。</li></ul>
  <p>鲸鱼娘衍生设计和图集补全内容的改编部分按 ${a('https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans','CC BY-NC-SA 4.0')} 署名、非商业性使用、相同方式共享。${a('https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode','许可全文')}。其他角色与第三方资料沿用各自使用条件。</p>
  <p><a href="${esc(DB.credits||'CREDITS.md')}" target="_blank" rel="noopener">完整创作记录 ${icon('link')}</a></p>
- <h2>关于收藏</h2><p>本页无需登录。收藏、阅读进度和夜间模式保存在当前浏览器。清除站点数据、更换浏览器或设备后，记录不会跟随。</p></article>`
+ <h2>声音和相机</h2><p>翻页、拍照等音效由 OpenAI Sound 生成并剪辑。声音默认关闭，拍照用的是故事里的插图，不调用设备的相机或麦克风。</p>
+ <h2>关于收藏</h2><p>本页无需登录。收藏、阅读进度、画本音效偏好和夜间模式保存在当前浏览器。清除站点数据、更换浏览器或设备后，记录不会跟随。</p></article>`
 }

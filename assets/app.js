@@ -82,6 +82,7 @@ function toolbar(name,line,art,action=''){
 }
 
 function packAction(pack){
+ if(pack.count===1)return `<a class="btn yellow compact" href="${esc(pack.zip)}" download="如衣_${esc(pack.title)}.zip">${icon('save')}下载 ZIP</a>`
  return `<a class="btn yellow compact" href="${esc(pack.zip)}" download="如衣_${esc(pack.title)}.zip">${icon('save')}整包下载<span>· ${pack.count} 张</span></a>`
 }
 

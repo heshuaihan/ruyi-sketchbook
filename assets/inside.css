@@ -212,3 +212,11 @@ dialog .next{right:13px;left:auto}
  .wall-pop .dismiss{right:10px}
  .wall-pop .pop-caption h2{top:8px;left:96px;right:55px;line-height:36px;font-size:18px}
 }
+
+/* 漫画附带的互动入口，与各篇自己的封面和阅读进度分开。 */
+.camera-story{width:fit-content;max-width:100%;display:flex;align-items:center;justify-content:center;gap:7px;padding:6px 12px;margin-top:12px;border-radius:30px;background:var(--mint);border:1.5px solid var(--grid);color:var(--teal);font-size:14px;font-weight:700;line-height:1.35;white-space:nowrap}
+.camera-story svg{flex:none;width:19px;height:19px}
+.camera-story svg:last-child{width:15px}
+.camera-story:hover,.camera-story:focus-visible{color:var(--ink);border-color:var(--teal)}
+.camera-end{margin:17px auto 10px;padding:10px 22px;font-size:16px}
+@media(max-width:520px){.camera-story:not(.camera-end){gap:5px;font-size:13px;padding:6px 9px;margin-top:9px}.camera-story:not(.camera-end) svg{width:17px}.camera-story:not(.camera-end) svg:last-child{width:12px}}

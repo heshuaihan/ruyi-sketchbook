@@ -101,7 +101,8 @@ function prepareReader(){
 function finishBook(r){
  const s=r.story,link=DB.walls.find(w=>w.story===s.story)
  showPopup(`<div class="read-end"><img src="assets/bunny.svg" alt=""><h2 id="pop-title">${s.preview?'试读到这里啦':'读完啦，谢谢你！'}</h2>
-  <p>${s.preview?(s.opening?'先替你把第一排的座位留着。':'谢谢你来翻开这个故事。'):(s.id==='front-row'?'圣诞快乐。也给你留了一个第一排的位子。':s.id==='paper-duck'?'好啦，今天也记得准点下班。':'把喜欢的这一页，留在心里吧。')}</p>
+  <p>${s.preview?(s.opening?'先替你把第一排的座位留着。':'谢谢你来翻开这个故事。'):(s.interaction?'这回，换你来按快门吧。':s.id==='front-row'?'圣诞快乐。也给你留了一个第一排的位子。':s.id==='paper-duck'?'好啦，今天也记得准点下班。':'把喜欢的这一页，留在心里吧。')}</p>
+  ${cameraLink(s,true)}
   <button class="btn coral compact" data-reader="first">${icon('book')}再读一遍</button>
   ${link?`<a class="btn yellow compact" href="#/walls/${esc(link.id)}">${icon('wall')}同篇壁纸</a>`:''}
   <a class="more" href="#/comics">回到漫画书架 ${icon('arrow')}</a></div>`,'finish',{})

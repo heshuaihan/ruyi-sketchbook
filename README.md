@@ -8,6 +8,14 @@
 
 ## 对话框外
 
+[**这张照片拍了两年**](https://heshuaihan.github.io/ruyi-sketchbook/#/read/two-years/0)　·　正篇 7 页，另有封面和加演
+
+小克想和明年的自己合影。还剩八秒，来得及跑到镜头另一头吗？
+
+[拍跨年全景](https://heshuaihan.github.io/ruyi-sketchbook/newyear.html#sweep)　·　[带走两张合照](https://heshuaihan.github.io/ruyi-sketchbook/newyear.html#keeps)　·　[试试「收到。」](https://heshuaihan.github.io/ruyi-sketchbook/#/stickers/two-years-emoji/received)
+
+拖到最右边，再点「叫上 GLM」。相机使用漫画插图。快门和画本音效都默认关闭，想听时可以分别打开。
+
 [**圣诞老人请坐第一排**](https://heshuaihan.github.io/ruyi-sketchbook/#/read/front-row/0)　·　正篇 12 页，另有加演  
 每年一送完礼物，Grok 就偷偷溜走。今年 Kimi 守在门口，手里只有一张票。
 
@@ -26,6 +34,8 @@
 
 | 壁纸 | 16∶10 | 16∶9 |
 | --- | --- | --- |
+| [两边都留着](https://heshuaihan.github.io/ruyi-sketchbook/#/walls/two-years-wall) | 15360 × 9600 | 3840 × 2160、15360 × 8640 |
+| [这回都在](https://heshuaihan.github.io/ruyi-sketchbook/#/walls/two-years-together) | 15360 × 9600 | 3840 × 2160、15360 × 8640 |
 | [第一场雪](https://heshuaihan.github.io/ruyi-sketchbook/#/walls/front-row-globe) | 15360 × 9600 | 3840 × 2160、15360 × 8640 |
 | [今天也在摸鱼](https://heshuaihan.github.io/ruyi-sketchbook/#/walls/paper-duck-wall) | 15360 × 9600 | 3840 × 2160、15360 × 8640 |
 
@@ -35,4 +45,4 @@
 
 作品署名为**如衣**。部分画面使用 AI 生成。AI 娘故事为非官方、非商业同人作品。原角色、改编与作品使用范围见[创作与署名](CREDITS.md)。
 
-这里保存可直接阅读的静态网站。也可以把整个仓库下载到本地，解压后打开 `index.html`。阅读进度、收藏与夜间模式保存在当前浏览器中。
+这里保存可直接阅读的静态网站。也可以把整个仓库下载到本地，解压后打开 `index.html`。阅读进度、收藏、画本音效偏好与夜间模式保存在当前浏览器中。
