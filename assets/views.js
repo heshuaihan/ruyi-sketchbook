@@ -9,7 +9,7 @@ function readingAt(s){
 function cameraLink(s,end=false){
  if(!s.interaction)return ''
  const camera='<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3.5 7h3.8l1.6-2.4h6.2L16.7 7h3.8a1.5 1.5 0 0 1 1.5 1.5v10a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 18.5v-10A1.5 1.5 0 0 1 3.5 7Z"/><circle cx="12" cy="13.1" r="4.2"/><path d="M18.5 10h.4"/></svg>'
- return `<a class="camera-story${end?' camera-end':''}" href="${esc(s.interaction)}">${camera}${end?'我也来拍一张':'拍跨年全景'}${icon('arrow')}</a>`
+ return `<a class="camera-story${end?' camera-end':''}" href="${esc(s.interaction)}">${camera}${end?'我也来拍一张':'<span>拍<span class="camera-date">跨年</span>全景</span>'}${icon('arrow')}</a>`
 }
 function storyShelf(rows,full=false){
  const alone=rows.length===1
@@ -17,9 +17,9 @@ function storyShelf(rows,full=false){
   const start=readingAt(s),go='#/read/'+s.id+'/'+start
   const call=start==='0'?(s.preview?'翻开试读':'开始阅读'):'接着读'
   return `<article class="story ${s.color}">
-   <a class="cover" style="aspect-ratio:${s.aspect.join('/')}" href="${go}" data-story="${s.id}" aria-label="${call}《${esc(s.title)}》"><img src="${esc(s.poster)}" alt="${esc(s.title)}封面"><span class="tag">${esc(s.tag||(s.preview?'试读':'全篇'))}</span><span class="read-label">${call} ${icon('arrow')}</span></a>
+   <a class="cover" style="aspect-ratio:${s.aspect.join('/')};--fit:${Math.min(1,s.aspect[0]*4/(s.aspect[1]*3)).toFixed(5)}" href="${go}" data-story="${s.id}" aria-label="${call}《${esc(s.title)}》"><img src="${esc(s.poster)}" alt="${esc(s.title)}封面"><span class="tag">${esc(s.tag||(s.preview?'试读':'全篇'))}</span><span class="read-label">${call} ${icon('arrow')}</span></a>
    <div class="book-info"><div class="metadata">${seriesTag(s.series)}<span>${s.opening?'封面 + 开篇':(s.pages.length-Number(s.hasCover))+' 页'+(s.hasCover?' + 封面':'')}</span></div>
-    <h3><a data-story="${s.id}" href="${go}">${esc(s.title)}</a></h3>
+    <h3><a data-story="${s.id}" href="${go}">${!full&&s.titleParts?s.titleParts.map(part=>`<span>${esc(part)}</span>`).join('<wbr>'):esc(s.title)}</a></h3>
     <div class="long-note">${s.sub?`<strong>${esc(s.sub)}</strong>`:''}<p>${esc(s.blurb)}</p></div>
     <div class="book-actions"><a class="btn compact coral" data-story="${s.id}" href="${go}">${icon('book')}${call}</a>${heart('story/'+s.id)}</div>
     ${cameraLink(s)}
@@ -50,8 +50,17 @@ function wallGrid(rows,mini=false){
 function artTitle(){
  return DB.title==='如衣的画本'?' <img class="mark" src="assets/wordmark.svg" alt="如衣的画本">':esc(DB.title)
 }
+function homeGallery(stories,walls){
+ // 单元优先，未指定代表图时回退到该单元的第一张，保留不属于漫画的独立作品。
+ const picks=new Map()
+ for(const w of walls){
+  if(!picks.has(w.story)||w.featured)picks.set(w.story,w)
+ }
+ const order=new Set([...stories.map(s=>s.story),...picks.keys()])
+ return Array.from(order,id=>picks.get(id)).filter(Boolean)
+}
 function homepage(){
- const pack=DB.packs[0]
+ const pack=DB.packs[0],books=DB.stories.slice(0,3),gallery=homeGallery(DB.stories,DB.walls)
  return `<section class="hero">
   <div class="container stage"><div class="intro">
    <div class="eyebrow">${arts.shine}<span>RUYI’S SKETCHBOOK</span>${arts.shine}</div>
@@ -64,15 +73,15 @@ function homepage(){
   </div>
  </section>
  <div class="container home">
- <div class="shelves">
-  <section class="shelf">${heading('漫画书架','book','#/comics','全部漫画')}${storyShelf(DB.stories.slice(0,2))}</section>
+ <div class="shelves${books.length===3?' trio':''}${pack?'':' books-only'}">
+  <section class="shelf">${heading('漫画书架','book','#/comics','全部漫画')}${storyShelf(books)}</section>
   ${pack?`<section class="shelf">${heading('表情包','patch','#/stickers','全部表情')}
    <div class="sticker-sheet">${arts.tape}
    ${stickerGrid(stickers.filter(x=>x.pack===pack).slice(0,8),true)}
    <div class="sheet-bottom"><a href="#/stickers/${pack.id}">${esc(pack.title)}</a>${packAction(pack)}</div></div>
   </section>`:''}
  </div>
- ${DB.walls.length?`<section class="shelf wall-shelf">${heading('壁纸画廊','frame','#/walls','全部壁纸')}${wallGrid(DB.walls.slice(0,3),true)}</section>`:''}
+ ${gallery.length?`<section class="shelf wall-shelf">${heading('壁纸画廊','frame','#/walls','全部壁纸')}${wallGrid(gallery,true)}</section>`:''}
  </div>`
 }
 function comicsPage(){
