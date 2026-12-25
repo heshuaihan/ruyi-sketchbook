@@ -26,7 +26,7 @@
 
 | 壁纸 | 16∶10 | 16∶9 |
 | --- | --- | --- |
-| [第一场雪](https://heshuaihan.github.io/ruyi-sketchbook/#/walls/front-row-globe) | 2560 × 1600、15360 × 9600 | — |
+| [第一场雪](https://heshuaihan.github.io/ruyi-sketchbook/#/walls/front-row-globe) | 15360 × 9600 | 3840 × 2160、15360 × 8640 |
 | [今天也在摸鱼](https://heshuaihan.github.io/ruyi-sketchbook/#/walls/paper-duck-wall) | 15360 × 9600 | 3840 × 2160、15360 × 8640 |
 
 高清壁纸经超分辨率放大。点开壁纸后可按自己的屏幕选择尺寸。

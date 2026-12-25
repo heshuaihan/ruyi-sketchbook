@@ -71,9 +71,8 @@ dialog .next{right:13px;left:auto}
 .pop-end{justify-content:center;padding-bottom:6px}
 .pop-end .btn{flex:1;font-size:16px;padding:11px 15px;border-width:2px;border-radius:15px;box-shadow:1px 3px var(--lift)}
 .wall-pop{width:min(1040px,94%);padding:18px}
-.wall-pop-art{background:var(--cream);min-height:120px}
+.wall-pop-art{background:var(--cream);min-height:120px;position:static}
 .wall-pop-art>img{display:block;width:auto;max-height:60vh;max-height:60dvh;object-fit:contain}
-.wall-pop .pop-caption{margin:17px 0 13px}
 .choices a{flex:1;background:var(--cream);border-radius:16px;padding:10px 6px;border:1px solid var(--hair);line-height:1.55;font-size:15px;gap:10px}
 .choices a:hover{background:var(--peach)}
 .choices a small{display:block;font-size:13px;color:var(--muted)}
@@ -115,7 +114,6 @@ dialog .next{right:13px;left:auto}
  .choices .ic{width:17px}
  dialog,.wall-pop{padding:14px;border-radius:19px}
  .wall-pop{padding:10px 10px 14px}
- .wall-pop .pop-caption{margin:12px 4px}
  .pop-caption{gap:7px;margin:14px 2px}
  .pop-caption h2{font-size:20px}
  .pop-caption p,.draft-note{font-size:13px}
@@ -127,7 +125,6 @@ dialog .next{right:13px;left:auto}
  dialog .prev{left:6px}dialog .next{right:6px}
  .love-btn.with-text{padding:0 9px;font-size:14px}
  .wall-pop-art>img{max-height:48dvh}
- .wall-pop-art .round{opacity:.85}
  .credits{font-size:15px}
  .credits h2{font-size:20px}
  .note{font-size:14px;margin-top:29px}
@@ -169,6 +166,8 @@ dialog .next{right:13px;left:auto}
 }
 
 .wall-pop .draft-note+.choices{margin-top:10px}
+.wall-share{flex-shrink:0}
+.wall-share .love-btn.with-text{white-space:nowrap}
 
 .col-kind{display:inline-block;vertical-align:middle;line-height:1.5;font-weight:700;letter-spacing:.02em;font-size:13px;padding:3px 10px;border-radius:9px;background:var(--mint);margin-left:12px}
 
@@ -191,4 +190,25 @@ dialog .next{right:13px;left:auto}
  .feature-detail h3{font-size:20px;margin:3px 0}
  .feature-detail p{font-size:15px}.wall-actions{display:inline-flex;margin-right:17px}
  .feature-detail .more{font-size:14px}
+}
+
+/* 为壁纸预览单独留一行控件，整张图都能看清。 */
+.wall-pop{padding-top:64px}
+.wall-pop .prev,.wall-pop .next,.wall-pop .dismiss{top:11px;transform:none;opacity:1}
+.wall-pop .prev{left:16px}
+.wall-pop .next{left:69px;right:auto}
+.wall-pop .dismiss{right:16px}
+.wall-pop .pop-caption h2{position:absolute;top:10px;left:122px;right:122px;line-height:42px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wall-pop .pop-caption{margin:10px 2px}
+.wall-pop .pop-caption p{margin-top:0}
+@media(min-width:721px){
+ .wall-pop-art>img{max-height:clamp(120px,calc(91dvh - 268px),60dvh)}
+}
+@media(max-width:720px){
+ .wall-pop{padding-top:55px}
+ .wall-pop .prev,.wall-pop .next,.wall-pop .dismiss{top:9px}
+ .wall-pop .prev{left:10px}
+ .wall-pop .next{left:54px}
+ .wall-pop .dismiss{right:10px}
+ .wall-pop .pop-caption h2{top:8px;left:96px;right:55px;line-height:36px;font-size:18px}
 }
