@@ -220,3 +220,12 @@ dialog .next{right:13px;left:auto}
 .camera-story:hover,.camera-story:focus-visible{color:var(--ink);border-color:var(--teal)}
 .camera-end{margin:17px auto 10px;padding:10px 22px;font-size:16px}
 @media(max-width:520px){.camera-story:not(.camera-end){gap:5px;font-size:13px;padding:6px 9px;margin-top:9px}.camera-story:not(.camera-end) svg{width:17px}.camera-story:not(.camera-end) svg:last-child{width:12px}}
+
+/* 书签按故事类型分组，复制网址后仍停在选中的那排。 */
+.shelf-filters{display:flex;flex-wrap:wrap;gap:11px;margin:0 0 36px;align-items:center}
+.shelf-filters a{display:inline-flex;gap:8px;align-items:center;justify-content:center;background:var(--white);padding:7px 14px;border-radius:15px 15px 15px 5px;border:1.5px solid var(--hair);font-weight:800;line-height:1.6;font-size:15px;min-height:43px}
+.shelf-filters a:hover{border-color:var(--accent)}
+.shelf-filters a b{background:var(--mint);color:var(--teal);min-width:22px;height:22px;padding:0 5px;font-size:13px;line-height:22px;border-radius:12px;text-align:center}
+.shelf-filters a[aria-current]{border:2px solid var(--line);background:var(--gold);color:#422a33;box-shadow:2px 3px 0 var(--lift)}
+.shelf-filters a[aria-current] b{background:#fff5cf;color:#743d28}
+@media (max-width:570px){.shelf-filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-bottom:26px}.shelf-filters a{padding:6px 7px;justify-content:space-between;gap:4px;font-size:14px}.shelf-filters a b{font-size:12px}}

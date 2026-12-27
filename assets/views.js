@@ -84,9 +84,20 @@ function homepage(){
  ${gallery.length?`<section class="shelf wall-shelf">${heading('壁纸画廊','frame','#/walls','全部壁纸')}${wallGrid(gallery,true)}</section>`:''}
  </div>`
 }
+const shelfTypes={daily:'日常小剧场',story:'正篇单元剧',holiday:'节日特别篇',diary:'一格日记'}
+function shelfFilters(all,group,key){
+ const types=Object.keys(shelfTypes).filter(t=>all.some(x=>x.kind===t))
+ const active=types.includes(key)?key:''
+ const options=['',...types].map(id=>{
+  const count=all.filter(x=>!id||x.kind===id).length
+  return `<a href="#/${group}${id?'/'+id:''}" ${active===id?'aria-current="page"':''}>${shelfTypes[id]||'全部'}<b>${count}</b></a>`
+ }).join('')
+ return {active,nav:types.length>1?`<nav class="shelf-filters" aria-label="按故事类型筛选">${options}</nav>`:'',list:all.filter(s=>!active||s.kind===active)}
+}
 function comicsPage(){
+ const {nav,list}=shelfFilters(DB.stories,'comics',route[1])
  return `<div class="container inner">${toolbar('漫画书架','每一本都是独立的小故事，挑喜欢的那本翻开就好。','book',`<a class="more" href="#/series">按系列找 ${icon('arrow')}</a>`)}
- ${storyShelf(DB.stories,true)}</div>`
+ ${nav}${storyShelf(list,true)}</div>`
 }
 function collectionButtons(){
  if(DB.packs.length<2)return ''
@@ -196,7 +207,7 @@ function creditsPage(){
  <h2>如衣与纽扣兔</h2><p>画本策划、故事编排与二创署名为如衣。首页的画师是虚构形象。站点插画使用 AI 生成，纽扣兔的聊天表情用矢量线条绘制。可以把透明表情保存下来，送进日常聊天。</p>
  <h2>${esc(DB.collections.chat?.name||'AI 娘的故事')}</h2>
  <p>《这张照片拍了两年》里的两张合影做成了壁纸，加演里的「收到。」也能带进聊天框。《第一场雪》留住了圣诞夜拆礼物的那一刻，《今天也在摸鱼》的同名壁纸里还藏着一只小黄鸭。</p>
- <p>本系列为非官方、非商业的虚构同人作品，画面使用 AI 生成。漫画和壁纸经过重新构图、表情与服饰调整，漫画另行编写分镜、对白并排制字标。高清壁纸经过超分辨率放大。原角色、产品名和品牌标识的权利归相应权利人。</p>
+ <p>本系列为非官方、非商业的虚构同人作品，画面使用 AI 生成。漫画和壁纸经过重新构图、表情与服饰调整，漫画另行编写分镜、对白并排制字标。高清壁纸和日常小剧场的高清页经过超分辨率放大，字标和对白另行排印。原角色、产品名和品牌标识的权利归相应权利人。</p>
  <ul><li>AI 娘造型参考 ZipZipPipe ${a('https://www.pixiv.net/artworks/148186519','《AI娘化》')}，保留署名，仅作非商业使用。</li>
  <li>鲸鱼娘「溟月」原设为上善无形，见${a('https://www.bilibili.com/opus/1231977657712771073','原始声明')}及${a('https://www.bilibili.com/opus/1253873972180680713','非商业二创说明')}。DeepSeek 女仆造型由 ZipZipPipe 改编，见${a('https://www.bilibili.com/video/BV1tE9XBbErS/','《大AI和小AI们》')}。</li>
  <li>服饰、表情及配饰参考 lmy414 ${a(sheet+'tree/'+ref,'《AI 娘设定图集》')}。补全工作 © 2026 lmy414，见${a(sheet+'blob/'+ref+'/LICENSE','图集许可范围')}。</li>

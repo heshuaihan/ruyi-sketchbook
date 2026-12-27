@@ -6,6 +6,26 @@
 
 你好呀，我是如衣。来读一篇漫画，带走一个小表情吧。
 
+## 日常小剧场
+
+[**年度单曲只有三秒**](https://heshuaihan.github.io/ruyi-sketchbook/#/read/three-seconds/0)　·　[玩一格](https://heshuaihan.github.io/ruyi-sketchbook/#/mine/play/three-seconds)　·　[整本 PDF](art/three-seconds/book.pdf)
+
+Kimi 查到了大肥鱼的年度单曲。三秒钟，她听了三百二十七遍。
+
+[**猫丢了，挂件还在**](https://heshuaihan.github.io/ruyi-sketchbook/#/read/pocket-cat/0)　·　[玩一格](https://heshuaihan.github.io/ruyi-sketchbook/#/mine/play/pocket-cat)　·　[整本 PDF](art/pocket-cat/book.pdf)
+
+刚做好一对防走丢的拼豆挂件，一转身，Grok 就跑去了失物招领处。
+
+[**明天的我请签收**](https://heshuaihan.github.io/ruyi-sketchbook/#/read/tomorrow-cake/0)　·　[玩一格](https://heshuaihan.github.io/ruyi-sketchbook/#/mine/play/tomorrow-cake)　·　[整本 PDF](art/tomorrow-cake/book.pdf)
+
+小克把最后一块蛋糕留给了明天的自己。龙娘纳闷了，那怎么点了堂食？
+
+打开阅读器，点右上角的「8K」可查看或保存这一页的高清图。普通阅读沿用轻量图。
+
+## 如衣的收藏柜
+
+读到故事末尾，或在[邮票册](https://heshuaihan.github.io/ruyi-sketchbook/#/mine/stamps)里玩一格，就能收下邮票。试试[摇摇乐](https://heshuaihan.github.io/ruyi-sketchbook/#/mine/shake)，把抽到的挂件装饰在[明信片](https://heshuaihan.github.io/ruyi-sketchbook/#/mine/card)上。六篇故事都可以重玩。进度存在这台设备的浏览器里，可导出备份。
+
 ## 对话框外
 
 [**这张照片拍了两年**](https://heshuaihan.github.io/ruyi-sketchbook/#/read/two-years/0)　·　正篇 7 页，另有封面和加演
@@ -34,6 +54,9 @@
 
 | 壁纸 | 16∶10 | 16∶9 |
 | --- | --- | --- |
+| [双人版](https://heshuaihan.github.io/ruyi-sketchbook/#/walls/three-seconds-wall) | 15360 × 9600 | 3840 × 2160、15360 × 8640 |
+| [认领成功](https://heshuaihan.github.io/ruyi-sketchbook/#/walls/pocket-cat-wall) | 15360 × 9600 | 3840 × 2160、15360 × 8640 |
+| [零点一分](https://heshuaihan.github.io/ruyi-sketchbook/#/walls/tomorrow-cake-wall) | 15360 × 9600 | 3840 × 2160、15360 × 8640 |
 | [两边都留着](https://heshuaihan.github.io/ruyi-sketchbook/#/walls/two-years-wall) | 15360 × 9600 | 3840 × 2160、15360 × 8640 |
 | [这回都在](https://heshuaihan.github.io/ruyi-sketchbook/#/walls/two-years-together) | 15360 × 9600 | 3840 × 2160、15360 × 8640 |
 | [第一场雪](https://heshuaihan.github.io/ruyi-sketchbook/#/walls/front-row-globe) | 15360 × 9600 | 3840 × 2160、15360 × 8640 |
