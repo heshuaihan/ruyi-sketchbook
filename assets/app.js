@@ -154,7 +154,8 @@ function draw(){
 function currentItems(kind){
  const a=kind==='emoji'?'emoji':'wall', list=a==='emoji'?stickers:DB.walls
  const keys=new Set($$('[data-'+a+']',main).filter(b=>!b.closest('[hidden]')).map(b=>b.dataset[a]))
- return list.filter(x=>keys.has(x.key||x.id))
+ const lookup=new Map(list.map(x=>[x.key||x.id,x]))
+ return Array.from(keys,key=>lookup.get(key)).filter(Boolean)
 }
 popup.addEventListener('close',clearPopup)
 popup.addEventListener('click',e=>{

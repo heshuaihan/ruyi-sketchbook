@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="115" height="115" viewBox="0 0 115 115"><title>鲸鱼风筝</title><defs><linearGradient id="signfruit" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffd758"/><stop offset=".58" stop-color="#ff9342"/><stop offset="1" stop-color="#ee5342"/></linearGradient><linearGradient id="row0" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffbcb"/><stop offset=".58" stop-color="#ffdd74"/><stop offset="1" stop-color="#ff9648"/></linearGradient><linearGradient id="row1" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f4fff3"/><stop offset=".58" stop-color="#91ecdd"/><stop offset="1" stop-color="#42bbd5"/></linearGradient><g id="motif" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#412237"><g transform="rotate(13 51 50)">
+<path fill="#ffefba" stroke-width="5.1" d="M47 6 L86 35 48 79 9 35Z"/>
+<path fill="#36b3c7" stroke="none" d="M47 11 L80 36 48 74 15 36Z"/>
+<path fill="none" stroke="#ffe9c4" stroke-width="2.2" d="M47 8V74M13 36L84 36"/>
+<path stroke-width="1.45" fill="#fffdf3" d="M27 47C29 40 37 39 43 43Q54 51 60 44Q57 41 59 38Q64 38 65 41Q69 36 73 38Q73 43 65 46C58 63 22 58 27 47Z"/>
+<circle cx="34" cy="47" r="1.7" stroke="none" fill="#403457"/>
+<path stroke="#fffcee" stroke-width="3.8" d="M39 33Q37 28 33 28M43 32Q43 28 46 26"/>
+<path d="M46 76Q22 64 28 84Q30 90 45 81Q50 93 66 92M48 77Q70 62 68 83Q67 90 51 81Q46 91 39 95" stroke-width="4" fill="#ff875b"/>
+<circle cx="48" cy="79" r="4.5" fill="#ffcd5d" stroke-width="3"/>
+<path d="M83 51V71 M75 61H91" stroke-width="5.5"/><path d="M83 51V71 M75 61H91" stroke="#ffe07a" stroke-width="3"/>
+</g></g></defs><use xlink:href="#motif" transform="translate(7 7) scale(1) "/></svg>

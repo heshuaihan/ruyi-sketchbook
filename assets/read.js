@@ -113,11 +113,11 @@ function hdChoices(r){
  const no=book.hasCover&&r.p===0?'封面':'第 '+(r.p+Number(!book.hasCover))+' 页',name=esc(book.title)
  const size=b=>(b/1e6).toFixed(1)+' MB'
  showPopup(`<h2 id="pop-title">${esc(p.title)}</h2>
-  <div class="hd-spec"><img src="${esc(p.mini)}" alt=""><div><p>${name}</p><strong>${no} · 高清图</strong><small>${p.hdW} × ${p.hdH}　${size(p.hdBytes)}</small></div></div>
-  <div class="hd-actions"><a class="btn yellow compact" href="${esc(p.hd)}" rel="noopener" target="_blank">${icon('zoom')}打开大图</a>
-  <a class="btn coral compact" href="${esc(p.hd)}" download="如衣_${name}_${no}_8K.jpg">${icon('save')}保存本页</a></div>
+  <div class="hd-spec"><img src="${esc(p.mini)}" alt=""><div><p>${name}</p><strong>${no} · 8K 高清图</strong><small>${p.hdW} × ${p.hdH}　${size(p.hdBytes)}</small></div></div>
+  <div class="hd-actions"><a class="btn yellow compact" href="${esc(p.src)}" rel="noopener" target="_blank">${icon('zoom')}看阅读图</a>
+  <a class="btn coral compact" href="${esc(p.hd)}" download="如衣_${name}_${no}_8K.jpg">${icon('save')}下载 8K</a></div>
   ${book.pdf?`<a class="hd-pdf" href="${esc(book.pdf)}" download="如衣_${name}.pdf">${icon('book')}整册 PDF · ${book.pages.length} 页 <small>${size(book.pdfBytes)}</small>${icon('save')}</a>`:''}
-  <p class="hd-note">高清图长边 7680 像素，采用超分辨率放大和独立排字。PDF 收录阅读版，方便离线翻看。</p>`,'hd-pop',{kind:'hd'})
+  <p class="hd-note">网页与 PDF 都用宽 ${p.w} 像素的阅读版。想放大看细节，可单独下载这页的 8K 图。画面经过超分辨率放大，文字单独排印。</p>`,'hd-pop',{kind:'hd'})
 }
 function readIndex(r){
  const s=r.story

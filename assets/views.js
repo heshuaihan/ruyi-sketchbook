@@ -23,7 +23,8 @@ function storyShelf(rows,full=false){
     <div class="long-note">${s.sub?`<strong>${esc(s.sub)}</strong>`:''}<p>${esc(s.blurb)}</p></div>
     <div class="book-actions"><a class="btn compact coral" data-story="${s.id}" href="${go}">${icon('book')}${call}</a>${heart('story/'+s.id)}</div>
     ${cameraLink(s)}
-    ${start!=='0'?`<a class="restart" href="#/read/${s.id}/0" data-story="${s.id}">从封面重读</a>`:''}
+    ${s.kind==='pocket'?`<a class="camera-story stamp-story" href="${esc(DB.desk.zine)}">${icon('dkmail')}翻书盖爪印 ${icon('arrow')}</a>`:''}
+    ${start!=='0'?`<a class="restart" href="#/read/${s.id}/0" data-story="${s.id}">从${s.hasCover?'封面':'开头'}重读</a>`:''}
    </div></article>`
  }).join('')}</div>`
 }
@@ -59,8 +60,34 @@ function homeGallery(stories,walls){
  const order=new Set([...stories.map(s=>s.story),...picks.keys()])
  return Array.from(order,id=>picks.get(id)).filter(Boolean)
 }
+let galleryIndex=0
+const gallerySize=6
+function galleryRows(){
+ const rows=homeGallery(DB.stories,DB.walls)
+ // 留一个位置给正在跨年的那张合照。
+ const year=rows.findIndex(w=>w.id==='two-years-together')
+ if(year>=gallerySize)rows.splice(gallerySize-1,0,rows.splice(year,1)[0])
+ return rows
+}
+function galleryContents(rows){
+ const groups=Math.ceil(rows.length/gallerySize)
+ const start=galleryIndex*gallerySize
+ return wallGrid(rows.slice(start,start+gallerySize),true)+(groups<=1?'':`<div class="pick-nav" role="group" aria-label="切换首页代表壁纸"><button class="round" type="button" data-picks="-1" aria-label="上一组壁纸">${icon('left')}</button><span role="status" aria-live="polite">${galleryIndex+1} / ${groups}</span><button class="pick-forward" type="button" data-picks="1" aria-label="下一组壁纸">换一组 ${icon('right')}</button></div>`)
+}
+document.addEventListener('click',ev=>{
+ const btn=ev.target.closest('button[data-picks]')
+ if(!btn)return
+ const shelf=btn.closest('.wall-shelf'),inside=shelf?.querySelector('.pick-pages')
+ if(!inside)return
+ const list=galleryRows(),groups=Math.ceil(list.length/gallerySize)
+ galleryIndex=(galleryIndex+Number(btn.dataset.picks)+groups)%groups
+ inside.innerHTML=galleryContents(list)
+ const target=inside.querySelector('[data-wall]')
+ if(target)target.focus({preventScroll:true})
+ shelf.scrollIntoView({behavior:'instant',block:'start'})
+})
 function homepage(){
- const pack=DB.packs[0],books=DB.stories.slice(0,3),gallery=homeGallery(DB.stories,DB.walls)
+ const pack=DB.packs.find(p=>p.id==='two-cats-moods')||DB.packs[0],books=DB.stories.slice(0,3),gallery=galleryRows()
  return `<section class="hero">
   <div class="container stage"><div class="intro">
    <div class="eyebrow">${arts.shine}<span>RUYI’S SKETCHBOOK</span>${arts.shine}</div>
@@ -74,17 +101,17 @@ function homepage(){
  </section>
  <div class="container home">
  <div class="shelves${books.length===3?' trio':''}${pack?'':' books-only'}">
-  <section class="shelf">${heading('漫画书架','book','#/comics','全部漫画')}${storyShelf(books)}</section>
+  <section class="shelf">${heading('漫画书架','book','#/comics','全部漫画 · '+DB.stories.length)}${storyShelf(books)}</section>
   ${pack?`<section class="shelf">${heading('表情包','patch','#/stickers','全部表情')}
    <div class="sticker-sheet">${arts.tape}
    ${stickerGrid(stickers.filter(x=>x.pack===pack).slice(0,8),true)}
    <div class="sheet-bottom"><a href="#/stickers/${pack.id}">${esc(pack.title)}</a>${packAction(pack)}</div></div>
   </section>`:''}
  </div>
- ${gallery.length?`<section class="shelf wall-shelf">${heading('壁纸画廊','frame','#/walls','全部壁纸')}${wallGrid(gallery,true)}</section>`:''}
+ ${gallery.length?`<section class="shelf wall-shelf">${heading('壁纸画廊','frame','#/walls','全部壁纸 · '+DB.walls.length)}<div class="pick-pages">${galleryContents(gallery)}</div></section>`:''}
  </div>`
 }
-const shelfTypes={daily:'日常小剧场',story:'正篇单元剧',holiday:'节日特别篇',diary:'一格日记'}
+const shelfTypes={daily:'日常小剧场',story:'正篇单元剧',holiday:'节日特别篇',diary:'一格日记',pocket:'口袋书'}
 function shelfFilters(all,group,key){
  const types=Object.keys(shelfTypes).filter(t=>all.some(x=>x.kind===t))
  const active=types.includes(key)?key:''
@@ -207,13 +234,13 @@ function creditsPage(){
  <h2>如衣与纽扣兔</h2><p>画本策划、故事编排与二创署名为如衣。首页的画师是虚构形象。站点插画使用 AI 生成，纽扣兔的聊天表情用矢量线条绘制。可以把透明表情保存下来，送进日常聊天。</p>
  <h2>${esc(DB.collections.chat?.name||'AI 娘的故事')}</h2>
  <p>《这张照片拍了两年》里的两张合影做成了壁纸，加演里的「收到。」也能带进聊天框。《第一场雪》留住了圣诞夜拆礼物的那一刻，《今天也在摸鱼》的同名壁纸里还藏着一只小黄鸭。</p>
- <p>本系列为非官方、非商业的虚构同人作品，画面使用 AI 生成。漫画和壁纸经过重新构图、表情与服饰调整，漫画另行编写分镜、对白并排制字标。高清壁纸和日常小剧场的高清页经过超分辨率放大，字标和对白另行排印。原角色、产品名和品牌标识的权利归相应权利人。</p>
+ <p>本系列为非官方、非商业的虚构同人作品，画面使用 AI 生成。漫画和壁纸经过重新构图、表情与服饰调整，漫画另行编写分镜、对白并排制字标。高清壁纸和漫画高清页经过超分辨率放大，字标和对白另行排印。原角色、产品名和品牌标识的权利归相应权利人。</p>
  <ul><li>AI 娘造型参考 ZipZipPipe ${a('https://www.pixiv.net/artworks/148186519','《AI娘化》')}，保留署名，仅作非商业使用。</li>
  <li>鲸鱼娘「溟月」原设为上善无形，见${a('https://www.bilibili.com/opus/1231977657712771073','原始声明')}及${a('https://www.bilibili.com/opus/1253873972180680713','非商业二创说明')}。DeepSeek 女仆造型由 ZipZipPipe 改编，见${a('https://www.bilibili.com/video/BV1tE9XBbErS/','《大AI和小AI们》')}。</li>
  <li>服饰、表情及配饰参考 lmy414 ${a(sheet+'tree/'+ref,'《AI 娘设定图集》')}。补全工作 © 2026 lmy414，见${a(sheet+'blob/'+ref+'/LICENSE','图集许可范围')}。</li>
  <li>称呼与性格参考 Mr. Denial（否定先生）编写的${a('https://github.com/Tiramisu-neko/ai-character-cards-and-lore/tree/8966f9ac485588ae298fb541c75c992d2f47b7e4','《角色设定与创作手册》及角色卡')}。</li></ul>
  <p>鲸鱼娘衍生设计和图集补全内容的改编部分按 ${a('https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans','CC BY-NC-SA 4.0')} 署名、非商业性使用、相同方式共享。${a('https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode','许可全文')}。其他角色与第三方资料沿用各自使用条件。</p>
  <p><a href="${esc(DB.credits||'CREDITS.md')}" target="_blank" rel="noopener">完整创作记录 ${icon('link')}</a></p>
- <h2>声音和相机</h2><p>翻页、拍照等音效由 OpenAI Sound 生成并剪辑。声音默认关闭，拍照用的是故事里的插图，不调用设备的相机或麦克风。</p>
- <h2>关于收藏</h2><p>本页无需登录。收藏、阅读进度、画本音效偏好和夜间模式保存在当前浏览器。清除站点数据、更换浏览器或设备后，记录不会跟随。</p></article>`
+ <h2>声音和相机</h2><p>翻页、拍照等音效由 OpenAI Sound 生成并剪辑。声音默认关闭，拍照用的是故事里的插图，不调用设备的相机或麦克风。《借我一会儿呼噜声》可自选一段声音在设备上试听，录音不会上传或存入画本。</p>
+ <h2>关于收藏</h2><p>本页无需登录。收藏、阅读进度、画本音效偏好和夜间模式保存在当前浏览器。小房间、信件、拍立得和阅读便签也只保存在当前浏览器。换设备前，可从<a href="#/mine/archive">房间存档</a>导出房间、信件与相册，便签在<a href="#/mine/issues">新作书桌</a>单独导出。清除站点数据会一并清除本机记录。</p></article>`
 }

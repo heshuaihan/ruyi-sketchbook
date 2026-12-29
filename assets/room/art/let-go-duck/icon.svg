@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="115" height="115" viewBox="0 0 115 115"><title>星星小鸭</title><defs><linearGradient id="signfruit" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffd758"/><stop offset=".58" stop-color="#ff9342"/><stop offset="1" stop-color="#ee5342"/></linearGradient><linearGradient id="row0" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff8dc"/><stop offset=".58" stop-color="#ffd75e"/><stop offset="1" stop-color="#ff7647"/></linearGradient><linearGradient id="row1" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff8d7"/><stop offset=".58" stop-color="#ffb7a8"/><stop offset="1" stop-color="#fb5262"/></linearGradient><g id="motif" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#412237"><g transform="rotate(-8 52 52)">
+<path fill="#ffcf45" stroke-width="4.7" d="M50 18C13 13 3 48 25 61Q10 65 12 79Q17 86 26 79Q27 94 50 92Q72 93 75 78Q88 86 90 77Q88 62 76 61C99 35 76 15 58 18Q64 10 71 12Q70 4 61 5Q53 6 51 14Q42 2 36 9Z"/>
+<path fill="#58cee0" stroke-width="3.6" d="M26 59Q50 67 75 59L51 84Z"/>
+<path fill="#fff1ad" stroke-width="1.4" d="m50 65 2 4 5 1-3 3 1 4-5-2-4 2 1-4-4-3 5-1Z"/>
+<path fill="none" d="M30 36L35 37 M69 36L64 37" stroke-width="7.7"/>
+<path fill="#fc8352" d="M34 54 Q49 36 66 54 Q70 60 52 58Q29 60 34 54Z M18 88Q16 73 30 72Q42 73 41 89Q36 98 18 88Z M62 89Q60 74 72 73Q85 71 85 87Q80 98 62 89Z" stroke-width="3.3"/>
+<path stroke="#ff966a" stroke-width="4" d="M24 48h6 M70 48h6"/>
+<path d="M11 12V28 M4 20H18" stroke-width="6"/><path d="M11 12V28 M4 20H18" stroke-width="3" stroke="#fff4c8"/>
+</g></g></defs><use xlink:href="#motif" transform="translate(7 7) scale(1) "/></svg>

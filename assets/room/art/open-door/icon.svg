@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="115" height="115" viewBox="0 0 115 115"><title>小橘鱼</title><defs><linearGradient id="signfruit" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffd758"/><stop offset=".58" stop-color="#ff9342"/><stop offset="1" stop-color="#ee5342"/></linearGradient><linearGradient id="row0" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff6cd"/><stop offset=".58" stop-color="#ffb466"/><stop offset="1" stop-color="#f16a4d"/></linearGradient><linearGradient id="row1" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff8bd"/><stop offset=".58" stop-color="#ffdb72"/><stop offset="1" stop-color="#ffaf43"/></linearGradient><g id="motif" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#412237"><g transform="rotate(-18 50 50)">
+ <path d="M70 48Q88 25 94 34L89 51Q99 70 93 73Q86 78 70 58Z" fill="#ff9d35" stroke-width="4.6"/>
+ <path d="M35 28Q38 9 50 23L59 35 M36 73Q44 89 52 74" fill="#ff8153" stroke-width="4.6"/>
+ <path d="M4 53C15 21 55 18 74 51C58 85 15 79 4 53Z" fill="url(#signfruit)" stroke-width="5.5"/>
+ <path d="M31 30Q45 50 31 72" fill="#ffc44e" stroke-width="3.5"/>
+ <circle cx="20" cy="49" r="5.1" stroke="none" fill="#402133"/><circle cx="18.8" cy="47.8" r="1.7" stroke="none" fill="white"/>
+ <path d="M43 37q12 4 2 12q12 5 0 13 M57 43q10 5 0 12 M90 44l-9 7 10 8" stroke="#fff5a9" stroke-width="3.4"/>
+ <path d="M15 12V28 M8 20h14" stroke-width="4.2" stroke="#fff3a7"/>
+ </g></g></defs><use xlink:href="#motif" transform="translate(7 7) scale(1) "/></svg>

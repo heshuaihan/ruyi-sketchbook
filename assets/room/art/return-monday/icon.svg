@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="115" height="115" viewBox="0 0 115 115"><title>黄靴小雨滴</title><defs><linearGradient id="signfruit" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffd758"/><stop offset=".58" stop-color="#ff9342"/><stop offset="1" stop-color="#ee5342"/></linearGradient><linearGradient id="row0" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f6fffc"/><stop offset=".58" stop-color="#a2ecff"/><stop offset="1" stop-color="#58b7fc"/></linearGradient><linearGradient id="row1" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff9ca"/><stop offset=".58" stop-color="#ffd770"/><stop offset="1" stop-color="#ff8653"/></linearGradient><g id="motif" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#412237"><g transform="rotate(-5 49 52)">
+<path stroke-width="4.3" fill="#ffd753" d="M22 72H46V87Q45 97 12 93Q5 77 22 79Z M55 73H77V79Q94 78 88 93Q58 97 55 88Z"/>
+<path stroke-width="4.7" fill="#73c9fb" d="M46 4Q85 22 86 50C87 92 9 89 13 49Q15 35 37 28Q52 18 46 4Z"/>
+<path stroke-width="6" stroke="#fffddc" d="M24 43Q26 39 35 34"/>
+<path stroke-width="6.5" d="M37 49v3 M66 49v3"/>
+<path stroke-width="3.8" d="M46 58Q52 65 58 58"/>
+<path stroke-width="6" stroke="#ff9c83" d="M28 57l6 1 M69 58l5-1"/>
+<path stroke-width="4.2" fill="#73c9fb" d="M23 65Q40 63 39 78Q34 84 25 75M75 65Q60 63 61 78Q66 84 75 75"/>
+<path stroke-width="2" d="M17 82h9M70 81h9" stroke="#fff7d9"/>
+<path d="M18 13V28 M11 20H25" stroke-width="6"/><path d="M18 13V28 M11 20H25" stroke-width="3" stroke="#ffdf6c"/>
+</g></g></defs><use xlink:href="#motif" transform="translate(7 7) scale(1) "/></svg>

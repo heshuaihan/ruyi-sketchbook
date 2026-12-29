@@ -6,17 +6,38 @@
 
 你好呀，我是如衣。来读一篇漫画，带走一个小表情吧。
 
+## [新作书桌](https://heshuaihan.github.io/ruyi-sketchbook/#/mine/issues)
+
+喵喵把手手揣好了，塔塔把小鱼叼来了。选一本自己翻，也可以让猫挑。
+
+- [门都开了，你倒是进来呀](https://heshuaihan.github.io/ruyi-sketchbook/#/read/open-door/0)　·　说好只陪它玩三次的。
+- [本次列车开往星期八](https://heshuaihan.github.io/ruyi-sketchbook/#/read/eighth-day/0)　·　这张票，多写两个字就能坐。
+- [原画跑了！](https://heshuaihan.github.io/ruyi-sketchbook/#/read/living-bakery/0)　·　这幅画得平放，挂起来会掉馅。
+- [全公司只有它全勤](https://heshuaihan.github.io/ruyi-sketchbook/#/read/last-light/0)　·　她们都走了，它还在等谁？
+- [三分勇气，去冰](https://heshuaihan.github.io/ruyi-sketchbook/#/read/three-sips/0)　·　不能打字吗？非得开口？
+- [借我一会儿呼噜声](https://heshuaihan.github.io/ruyi-sketchbook/#/read/borrow-purr/0)　·　这段录音，能别剪吗？
+- [星期一，能退吗？](https://heshuaihan.github.io/ruyi-sketchbook/#/read/return-monday/0)　·　只穿过一双雨靴，还能退吗？
+- [夹到了，快松手！](https://heshuaihan.github.io/ruyi-sketchbook/#/read/let-go-duck/0)　·　今天可千万别夹中。
+- [最后一封](https://heshuaihan.github.io/ruyi-sketchbook/#/read/last-letter-pocket/0)　·　给邮局里最后下班的那一位。
+- [抱抱，次日达](https://heshuaihan.github.io/ruyi-sketchbook/#/read/button-bun-letter/0)　·　寄之前，我用力抱过了。
+
+[两只猫的 18 张表情](https://heshuaihan.github.io/ruyi-sketchbook/#/stickers/two-cats-moods)　·　[做一本月历](https://heshuaihan.github.io/ruyi-sketchbook/cats.html#month)　·　[翻口袋书，盖爪印](https://heshuaihan.github.io/ruyi-sketchbook/letter.html)　·　[纸上面包房](https://heshuaihan.github.io/ruyi-sketchbook/#/mine/issues/paper)
+
+[摆一摆小房间](https://heshuaihan.github.io/ruyi-sketchbook/#/mine/room)　·　[给未来的自己写信](https://heshuaihan.github.io/ruyi-sketchbook/#/mine/post)　·　[做一张拍立得](https://heshuaihan.github.io/ruyi-sketchbook/#/mine/photos)　·　[收集故事里的小礼物](https://heshuaihan.github.io/ruyi-sketchbook/#/mine/issues/toys)
+
+互动可以跳过，也可以从书桌重玩。所有抽取都是免费的，纪念物只在画本里使用。初次打开时声音默认关闭。
+
 ## 日常小剧场
 
-[**年度单曲只有三秒**](https://heshuaihan.github.io/ruyi-sketchbook/#/read/three-seconds/0)　·　[玩一格](https://heshuaihan.github.io/ruyi-sketchbook/#/mine/play/three-seconds)　·　[整本 PDF](art/three-seconds/book.pdf)
+[**年度单曲只有三秒**](https://heshuaihan.github.io/ruyi-sketchbook/#/read/three-seconds/0)　·　[玩一格](https://heshuaihan.github.io/ruyi-sketchbook/#/mine/play/three-seconds)　·　[整本 PDF](https://github.com/heshuaihan/ruyi-sketchbook/releases/download/library-2026-12-27/three-seconds-book.pdf)
 
 Kimi 查到了大肥鱼的年度单曲。三秒钟，她听了三百二十七遍。
 
-[**猫丢了，挂件还在**](https://heshuaihan.github.io/ruyi-sketchbook/#/read/pocket-cat/0)　·　[玩一格](https://heshuaihan.github.io/ruyi-sketchbook/#/mine/play/pocket-cat)　·　[整本 PDF](art/pocket-cat/book.pdf)
+[**猫丢了，挂件还在**](https://heshuaihan.github.io/ruyi-sketchbook/#/read/pocket-cat/0)　·　[玩一格](https://heshuaihan.github.io/ruyi-sketchbook/#/mine/play/pocket-cat)　·　[整本 PDF](https://github.com/heshuaihan/ruyi-sketchbook/releases/download/library-2026-12-27/pocket-cat-book.pdf)
 
 刚做好一对防走丢的拼豆挂件，一转身，Grok 就跑去了失物招领处。
 
-[**明天的我请签收**](https://heshuaihan.github.io/ruyi-sketchbook/#/read/tomorrow-cake/0)　·　[玩一格](https://heshuaihan.github.io/ruyi-sketchbook/#/mine/play/tomorrow-cake)　·　[整本 PDF](art/tomorrow-cake/book.pdf)
+[**明天的我请签收**](https://heshuaihan.github.io/ruyi-sketchbook/#/read/tomorrow-cake/0)　·　[玩一格](https://heshuaihan.github.io/ruyi-sketchbook/#/mine/play/tomorrow-cake)　·　[整本 PDF](https://github.com/heshuaihan/ruyi-sketchbook/releases/download/library-2026-12-27/tomorrow-cake-book.pdf)
 
 小克把最后一块蛋糕留给了明天的自己。龙娘纳闷了，那怎么点了堂食？
 
@@ -54,6 +75,16 @@ Kimi 查到了大肥鱼的年度单曲。三秒钟，她听了三百二十七遍
 
 | 壁纸 | 16∶10 | 16∶9 |
 | --- | --- | --- |
+| [再陪十分钟](https://heshuaihan.github.io/ruyi-sketchbook/#/walls/open-door-wall) | 15360 × 9600 | 3840 × 2160、15360 × 8640 |
+| [风把改天吹来了](https://heshuaihan.github.io/ruyi-sketchbook/#/walls/eighth-day-wall) | 15360 × 9600 | 3840 × 2160、15360 × 8640 |
+| [今日现烤](https://heshuaihan.github.io/ruyi-sketchbook/#/walls/living-bakery-wall) | 15360 × 9600 | 3840 × 2160、15360 × 8640 |
+| [都跟着呢](https://heshuaihan.github.io/ruyi-sketchbook/#/walls/last-light-wall) | 15360 × 9600 | 3840 × 2160、15360 × 8640 |
+| [最后一排的老顾客](https://heshuaihan.github.io/ruyi-sketchbook/#/walls/three-sips-wall) | 15360 × 9600 | 3840 × 2160、15360 × 8640 |
+| [一床星星](https://heshuaihan.github.io/ruyi-sketchbook/#/walls/borrow-purr-wall) | 15360 × 9600 | 3840 × 2160、15360 × 8640 |
+| [水花开了](https://heshuaihan.github.io/ruyi-sketchbook/#/walls/return-monday-wall) | 15360 × 9600 | 3840 × 2160、15360 × 8640 |
+| [全城最慢的车](https://heshuaihan.github.io/ruyi-sketchbook/#/walls/let-go-duck-wall) | 15360 × 9600 | 3840 × 2160、15360 × 8640 |
+| [沙发正中间](https://heshuaihan.github.io/ruyi-sketchbook/#/walls/last-letter-wall) | 15360 × 9600 | 3840 × 2160、15360 × 8640 |
+| [午睡请假](https://heshuaihan.github.io/ruyi-sketchbook/#/walls/two-cats-wall) | 15360 × 9600 | 3840 × 2160、15360 × 8640 |
 | [双人版](https://heshuaihan.github.io/ruyi-sketchbook/#/walls/three-seconds-wall) | 15360 × 9600 | 3840 × 2160、15360 × 8640 |
 | [认领成功](https://heshuaihan.github.io/ruyi-sketchbook/#/walls/pocket-cat-wall) | 15360 × 9600 | 3840 × 2160、15360 × 8640 |
 | [零点一分](https://heshuaihan.github.io/ruyi-sketchbook/#/walls/tomorrow-cake-wall) | 15360 × 9600 | 3840 × 2160、15360 × 8640 |
@@ -62,10 +93,12 @@ Kimi 查到了大肥鱼的年度单曲。三秒钟，她听了三百二十七遍
 | [第一场雪](https://heshuaihan.github.io/ruyi-sketchbook/#/walls/front-row-globe) | 15360 × 9600 | 3840 × 2160、15360 × 8640 |
 | [今天也在摸鱼](https://heshuaihan.github.io/ruyi-sketchbook/#/walls/paper-duck-wall) | 15360 × 9600 | 3840 × 2160、15360 × 8640 |
 
-高清壁纸经超分辨率放大。点开壁纸后可按自己的屏幕选择尺寸。
+高清壁纸经超分辨率放大。另有九张 1440 × 3120 手机锁屏，可在壁纸详情和新作书桌里找到。
 
 ## 关于这本画本
 
 作品署名为**如衣**。部分画面使用 AI 生成。AI 娘故事为非官方、非商业同人作品。原角色、改编与作品使用范围见[创作与署名](CREDITS.md)。
 
-这里保存可直接阅读的静态网站。也可以把整个仓库下载到本地，解压后打开 `index.html`。阅读进度、收藏、画本音效偏好与夜间模式保存在当前浏览器中。
+解压仓库后可打开 `index.html` 离线阅读。漫画在线版与顺读 PDF 使用宽 1920 像素的阅读图。带有「8K」按钮的漫画支持按页保存长边 7680 像素的高清图。PDF、8K 单页与 16K 壁纸需联网从 [画本下载区](https://github.com/heshuaihan/ruyi-sketchbook/releases) 取得。
+
+收藏、进度、便签与个人写下的信件只保存在当前浏览器里。清除网站数据前，请先导出所需的存档和便签。

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="115" height="115" viewBox="0 0 115 115"><title>勇气果茶</title><defs><linearGradient id="signfruit" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffd758"/><stop offset=".58" stop-color="#ff9342"/><stop offset="1" stop-color="#ee5342"/></linearGradient><linearGradient id="row0" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fffbd2"/><stop offset=".58" stop-color="#ffe675"/><stop offset="1" stop-color="#ff8454"/></linearGradient><linearGradient id="row1" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ddfff6"/><stop offset=".58" stop-color="#a2f3ef"/><stop offset="1" stop-color="#57c5f3"/></linearGradient><g id="motif" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#412237"><g transform="rotate(9 50 50)">
+<path d="M59 34L67 6L77 9L68 37Z" fill="#6bddbc" stroke-width="4"/>
+<path d="M19 31L81 29L72 88Q51 100 30 88Z" fill="#ffad56" stroke-width="5"/>
+<path d="M25 61Q44 54 55 61T76 60L72 87Q48 96 30 87Z" fill="#f97861" stroke="none"/>
+<path d="M15 28Q47 16 85 26L86 36Q48 31 13 38Z" stroke-width="4.5" fill="#fff1dd"/>
+<path d="M37 81L38 81M54 84H55M65 77H66" stroke-width="9"/>
+<path d="M49 39L57 50L70 51L60 61L61 72L49 67L36 72L39 59L30 51L43 50Z" fill="#ffe453" stroke-width="3.5"/>
+<path d="M44 56v1M54 56v1" stroke-width="4"/><path d="M46 60q3 4 6 0" stroke-width="2"/>
+<path d="M22 5v13M15 11h14M91 51v10M86 56h10" stroke="#d95c31" stroke-width="4"/></g></g></defs><use xlink:href="#motif" transform="translate(7 7) scale(1) "/></svg>

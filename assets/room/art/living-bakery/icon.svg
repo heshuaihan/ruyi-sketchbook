@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="115" height="115" viewBox="0 0 115 115"><title>猫耳吐司</title><defs><linearGradient id="signfruit" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffd758"/><stop offset=".58" stop-color="#ff9342"/><stop offset="1" stop-color="#ee5342"/></linearGradient><linearGradient id="row0" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff9e8"/><stop offset=".58" stop-color="#ffc286"/><stop offset="1" stop-color="#f27944"/></linearGradient><linearGradient id="row1" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffffc7"/><stop offset=".58" stop-color="#ffbd86"/><stop offset="1" stop-color="#ff6458"/></linearGradient><g id="motif" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#412237"><g transform="rotate(5 50 50)">
+<path stroke-width="5" fill="#bf6935" d="M14 51C1 43 7 27 17 24L20 6Q35 7 39 19L59 18Q66 6 80 7L83 25C98 33 97 49 89 53L89 82Q88 93 74 94L27 93Q13 92 14 82Z"/>
+<path stroke-width="4.4" fill="#ffcc77" d="M14 53C3 43 7 30 17 27L20 7Q35 9 37 23L56 23Q62 10 77 8L79 28Q93 39 81 51L81 82Q78 89 66 89L24 89Q14 88 14 79Z"/>
+<path stroke-width="3.6" fill="#fff5d3" d="M22 51Q9 29 38 30L53 29Q80 28 73 50L73 75Q73 81 64 81L30 81Q22 80 22 75Z"/>
+<path stroke-width="6.5" d="M34 52V55 M61 52V55"/>
+<path stroke-width="3.6" d="M38 64Q44 70 48 63Q52 70 57 63"/>
+<path stroke-width="5.4" stroke="#fa7f6e" d="M26 61l4-1M65 61h4"/>
+<path d="M45 58h5l-2 2z" fill="#e3533f" stroke-width="2.5"/>
+</g></g></defs><use xlink:href="#motif" transform="translate(7 7) scale(1) "/></svg>

@@ -229,3 +229,31 @@ dialog .next{right:13px;left:auto}
 .shelf-filters a[aria-current]{border:2px solid var(--line);background:var(--gold);color:#422a33;box-shadow:2px 3px 0 var(--lift)}
 .shelf-filters a[aria-current] b{background:#fff5cf;color:#743d28}
 @media (max-width:570px){.shelf-filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-bottom:26px}.shelf-filters a{padding:6px 7px;justify-content:space-between;gap:4px;font-size:14px}.shelf-filters a b{font-size:12px}}
+
+/* 新增的第四档与锁屏分行，避免长边规格挤在一起。 */
+.wall-pop .choices:has(a:nth-child(4)){display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.wall-pop .choices a{min-width:0}
+.wall-pop .choices a small{font-variant-numeric:tabular-nums}
+@media(min-width:701px) and (max-width:960px){.wall-pop .choices:has(a:nth-child(4)){grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.wall-pop .choices:has(a:nth-child(4)){grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.wall-pop .choices:has(a:nth-child(4)) a{padding:8px 4px;justify-content:center}.wall-pop .choices:has(a:nth-child(4)) a span{display:block;text-align:center}.wall-pop .choices:has(a:nth-child(4)) small{font-size:11px}.wall-pop .choices:has(a:nth-child(4)) .ic{display:none}}
+@media(max-width:364px){.wall-pop .choices:has(a:nth-child(4)){grid-template-columns:1fr}.wall-pop .choices:has(a:nth-child(4)) a{padding:8px}.wall-pop .choices:has(a:nth-child(4)) a span{display:flex;text-align:left;flex-direction:row;flex-wrap:wrap}}
+
+.wall-shelf{scroll-margin-top:92px}
+.pick-nav{display:flex;align-items:center;justify-content:center;margin-top:30px;gap:15px}
+.pick-nav span{font-size:15px;font-weight:800;color:var(--muted);font-variant-numeric:tabular-nums;min-width:46px;text-align:center}
+.pick-nav .round,.pick-forward{border:1.8px solid var(--line);box-shadow:1px 2px var(--lift);color:var(--ink);height:43px;display:inline-flex;align-items:center;justify-content:center}
+.pick-nav .round{width:43px}
+.pick-forward{background:var(--gold);border-radius:15px;gap:8px;padding:0 17px;color:#442932;font-weight:800}
+.pick-nav button:hover{transform:translateY(-1px);border-color:var(--teal)}
+.pick-nav button:active{transform:translateY(1px);box-shadow:none}
+.pick-nav .ic{height:19px;width:19px}
+@media(min-width:1024px){
+ .desk-pair{margin:24px 0 22px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+ .home .desk-pair .dk-entry,.home .desk-pair .is-shortcut a{margin:0;height:100%;padding:13px 19px 13px 14px;gap:16px}
+ .home .desk-pair .is-shortcut img{width:29%;max-width:165px}
+ .home .desk-pair .dk-entry b,.home .desk-pair .is-shortcut strong{font-size:21px}
+ .home .desk-pair .dk-entry small,.home .desk-pair .is-shortcut span{font-size:14px;line-height:1.6;margin-top:3px}
+ .home .desk-pair .dk-btn,.home .desk-pair .is-shortcut b{flex-shrink:0;white-space:nowrap}
+ .home .desk-pair .dk-entry>.dk-art{width:78px}
+}
+@media(max-width:740px){.pick-nav{margin-top:21px}.wall-shelf{scroll-margin-top:115px}}
